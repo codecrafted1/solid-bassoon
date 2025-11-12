@@ -1,0 +1,11 @@
+Flask
+Flask-Cors
+firebase-admin
+google-cloud-storage
+openai
+pytesseract
+PyMuPDF
+Pillow
+python-dotenv
+faiss-cpu     # optional if you want local vector index
+numpy
